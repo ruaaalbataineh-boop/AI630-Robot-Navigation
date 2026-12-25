@@ -214,7 +214,6 @@ AI630-Robot-Navigation/
 │       └── m3_interactive_before_learning.png
 │
 ├── report/
-│   ├── AI630_M4_Final_Technical_Report.pdf
 │   └── AI630_M4_Final_Technical_Report.docx
 │
 └── presentation/
